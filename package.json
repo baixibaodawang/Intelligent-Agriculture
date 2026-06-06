@@ -1,0 +1,15 @@
+{
+  "name": "intelligent-agriculture",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "install:all": "npm install --prefix client",
+    "dev:client": "npm run dev --prefix client",
+    "test": "npm test --prefix client && node --test tests/backend-source.test.js",
+    "build": "npm run build --prefix client"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
